@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Page</title>
+    <link rel="stylesheet" href="style.css" href="script.js">
+</head>
+<body> 
+    <div class="wrapper">
+        <form action="/register">
+            <h1>Register</h1>
+            <div class="input-box">
+                <label for="Full Name"></label>
+                <input type="text" id="full-name" name="full-name" placeholder="Full Name" required>
+            </div>
+            <div class="input-box">
+                <label for="username"></label>
+                <input type="text" id="username" name="username" placeholder="Username" required>
+            </div>
+            <div class="input-box">
+                <label for="email"></label>
+                <input type="email" id="email" name="email" placeholder="Email" required>
+            </div>
+            <div class="input-box">
+                <label for="password"></label>
+                <input type="password" id="password" name="password" placeholder="Password" required>
+            </div>
+             <div class="input-box">
+                <label for="confirm-password"></label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm Password" required>
+            </div>
+            <div class="login-link">
+                <p>Back to Login? <a href="index.html">Login here</a></p>
+            </div>
+            <div class="button">
+                <button type="submit">Register</button>
+        </form>
+    </div>
+</body>
+</html>
